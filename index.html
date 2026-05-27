@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>DNS - Domain Name System</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <header>
+
+        <div class="hero">
+
+            <h1>DNS</h1>
+
+            <p>
+                O DNS (Domain Name System) traduz nomes de domínio como
+                <strong>google.com</strong> em endereços IP como
+                <strong>142.251.32.14</strong>.
+            </p>
+
+            <button class="btn" onclick="mostrarMensagem()">
+                Entender DNS
+            </button>
+
+        </div>
+
+    </header>
+
+    <section>
+
+        <h1>Como o DNS Funciona?</h1>
+
+        <div class="dns-flow">
+
+            <div class="box user">
+                👤 Usuário
+            </div>
+
+            <div class="arrow">
+                ➜
+            </div>
+
+            <div class="box dns">
+                🌐 Servidor DNS
+            </div>
+
+            <div class="arrow">
+                ➜
+            </div>
+
+            <div class="box ip">
+                🖥️ IP Encontrado
+            </div>
+
+        </div>
+
+    </section>
+
+    <section>
+
+        <h1>Registros DNS</h1>
+
+        <div class="cards">
+
+            <div class="card">
+                <h2>A</h2>
+
+                <p>
+                    Traduz um domínio para um endereço IPv4.
+                </p>
+
+                <span>google.com → 142.251.32.14</span>
+            </div>
+
+            <div class="card">
+                <h2>AAAA</h2>
+
+                <p>
+                    Traduz um domínio para um endereço IPv6.
+                </p>
+
+                <span>google.com → IPv6</span>
+            </div>
+
+            <div class="card">
+                <h2>CNAME</h2>
+
+                <p>
+                    Cria apelidos para domínios.
+                </p>
+
+                <span>www.site.com → site.com</span>
+            </div>
+
+            <div class="card">
+                <h2>MX</h2>
+
+                <p>
+                    Define o servidor responsável pelos e-mails.
+                </p>
+
+                <span>mail.site.com</span>
+            </div>
+
+        </div>
+
+    </section>
+
+    <footer>
+        Projeto Educacional • DNS • Redes de Computadores
+    </footer>
+
+<script>
+
+function mostrarMensagem(){
+    alert("DNS converte nomes de domínio em endereços IP!");
+}
+
+</script>
+
+</body>
+</html>
